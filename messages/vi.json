@@ -203,7 +203,16 @@
       "copySuccess": "Đã copy ảnh vào clipboard.",
       "copyFail": "Không copy được. Trình duyệt có thể không hỗ trợ.",
       "charCount": "{count}/{max}"
-    }
+    },
+    "ancestorTree": {
+      "title": "Gia phả Họ Phan",
+      "shortDescription": "Trang giới thiệu Họ Phan làng Điệp Sơn (Duy Tiên, Ninh Bình): nguồn gốc dòng họ, nhà thờ họ, lễ trong năm và gia phả điện tử."
+    },
+    "ancestorGame": {
+      "title": "Về thăm nhà thờ họ",
+      "shortDescription": "Dạo quanh khuôn viên nhà thờ họ Phan trong không gian 3D."
+    },
+    "openExternal": "Mở trong tab mới"
   },
   "Common": {
     "readMore": "Đọc tiếp",

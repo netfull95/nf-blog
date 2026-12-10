@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tags',
     '/tools',
     '/about',
-    ...tools.map((tool) => `/tools/${tool.slug}`),
+    ...tools.filter((tool) => !tool.href).map((tool) => `/tools/${tool.slug}`),
   ]
   const staticRoutes: MetadataRoute.Sitemap = []
   for (const locale of routing.locales) {

@@ -15,7 +15,7 @@ export default async function MoreStrip({ financePost }: { financePost?: HomePos
         {tools.map((tool) => (
           <Link
             key={tool.slug}
-            href={`/tools/${tool.slug}`}
+            href={tool.href ?? `/tools/${tool.slug}`}
             className="hover:border-primary-500 rounded-lg border border-gray-200 px-3 py-2 text-sm text-gray-700 dark:border-gray-700 dark:text-gray-300"
           >
             <span aria-hidden="true">{tool.icon}</span> {tt(`${tool.i18nKey}.title`)}

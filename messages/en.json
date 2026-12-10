@@ -203,7 +203,16 @@
       "copySuccess": "Image copied to clipboard.",
       "copyFail": "Copy failed. Your browser may not support it.",
       "charCount": "{count}/{max}"
-    }
+    },
+    "ancestorTree": {
+      "title": "Phan Family Tree",
+      "shortDescription": "Home page of the Phan family from Điệp Sơn village (Duy Tiên, Ninh Bình): family origins, ancestral hall, yearly rites, and a digital family tree."
+    },
+    "ancestorGame": {
+      "title": "Visit the Ancestral Hall",
+      "shortDescription": "Walk around the Phan family ancestral hall in 3D."
+    },
+    "openExternal": "Opens in a new tab"
   },
   "Common": {
     "readMore": "Read more",

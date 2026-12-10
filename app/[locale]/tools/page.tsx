@@ -1,6 +1,6 @@
 import { genPageMetadata } from 'app/seo'
 import { setRequestLocale, getTranslations } from 'next-intl/server'
-import { Link } from '@/i18n/navigation'
+import Link from '@/components/Link'
 import { tools } from '@/data/toolsData'
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -31,7 +31,7 @@ export default async function ToolsPage({ params }: { params: Promise<{ locale: 
         {tools.map((tool) => (
           <li key={tool.slug}>
             <Link
-              href={`/tools/${tool.slug}`}
+              href={tool.href ?? `/tools/${tool.slug}`}
               aria-label={t('openTool')}
               className="hover:border-primary-500 dark:hover:border-primary-400 group flex h-full flex-col rounded-lg border border-gray-200 bg-white p-6 transition-colors dark:border-gray-700 dark:bg-gray-900"
             >
@@ -40,6 +40,11 @@ export default async function ToolsPage({ params }: { params: Promise<{ locale: 
               </div>
               <h2 className="group-hover:text-primary-500 dark:group-hover:text-primary-400 text-xl font-semibold text-gray-900 dark:text-gray-100">
                 {t(`${tool.i18nKey}.title` as 'qr.title')}
+                {tool.href && (
+                  <span className="ml-1 text-base text-gray-400" title={t('openExternal')}>
+                    ↗
+                  </span>
+                )}
               </h2>
               <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
                 {t(`${tool.i18nKey}.shortDescription` as 'qr.shortDescription')}
